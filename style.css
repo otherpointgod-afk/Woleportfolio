@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    }
+nav a {
+    margin-left: 20px;
+    font-weight: 500;
+    color: #333 !important;
+    }
+nav a:hover {
+    color: #6a5acd !important;
+    }
+.hero {
+    background: #fff;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    padding: 100px 20px;
+    text-align: center;
+    }
+.hero h1 {
+    font-weight: 700;
+    color: #1a1a3c;
+    }
+.hero p {
+    color: #555;
+    max-width: 650px;
+    margin: auto;
+    }
+.social-icons a {
+    margin: 0 10px;
+    font-size: 1.3rem;
+    color: #1a1a3c;
+    }
+.social-icons a:hover {
+    color: #6a5acd;
+    }
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+.about-section {
+    background: #fff;
+    border-radius: 40px;
+    padding: 60px 20px;
+    margin-top: 40px;
+    }
+.contact-section {
+    background: #6a5acd;
+    color: #fff;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    padding: 80px 20px;
+    }
+.contact-section h2 {
+      margin-bottom: 20px;
+    }
+    .contact-section .form-control {
+      border-radius: 10px;
+      border: none;
+      padding: 15px;
+    }
+    .btn-custom {
+      background: #fff;
+      color: #6a5acd;
+      font-weight: bold;
+      border-radius: 10px;
+      padding: 10px 20px;
+    }
+    .btn-custom:hover {
+      background: #ddd;
+    }
